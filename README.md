@@ -35,6 +35,6 @@ pyjournal/
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/fergbear/pyjournal.git
+   git clone https://github.com/fergbear/PyJournal---Local-Journaling-Note-Taking.git
    cd pyjournal
    python3 pyjournal.py
